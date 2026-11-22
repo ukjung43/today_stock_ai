@@ -1,0 +1,218 @@
+{
+  "slot": "weekend",
+  "created_at": "2026-11-22T22:01:57.386404+09:00",
+  "post": "코스피 -5.21%… 5천피 깨진 날 밤 나스닥도 -5.28%, 주말 내내 앱 못 열었읍니다 📉\n\n📌 금요일 마감\n• 코스피 4,869.96·코스닥 -5.71%\n• 삼성전자 -7.01%·SK하이닉스 -5.92%\n• 같은 날 밤 S&P500 -3.70%\n\n📰 놓쳤을 수도 있는 뉴스\n• 엔비디아 14% 급락, SEC 조사 소식까지\n• 앤트로픽 상장 이틀째 8.5% 급락\n• F4, 18년 만에 증안펀드 가동 준비\n\n🗓 내일부터 볼 것\n• 증안펀드 가동 여부\n• 한은 기준금리 결정·美 PCE 물가\n• 24일 엠비디 코스닥 첫 거래\n\n주말 한 줄 → 대만은 급락장에 공매도 빗장 걸었어오\n\n🐱 깨알 상식: 증안펀드 — 급락장에 금융권 돈으로 주식을 사들이는 기금\n\n더 자세한 얘기는 첫 댓글 🐾\n내일부터 또 출근길마다 국장 정리 배달해오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n증안펀드는 '증권시장안정펀드'예요. 급락장에서 금융권이 모은 돈으로 주식을 사서 시장을 받치는 기금이에요\n마지막 가동 뒤 18년 만이라, 그만큼 드문 일이래요\nF4는 경제·금융 당국 수장 네 명 모임인데, 지금은 '바로 가동할 수 있게 준비 착수' 단계예요\n실제로 돈이 들어가는지는 내일 장 열리기 전후 뉴스로 확인해봐야 해요",
+  "card_comment": "주말 내내 앱 못 엶",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "금요일 5천피 붕괴, 같은 날 밤 나스닥 폭락",
+        "why": "지난주 마무리",
+        "headline_ids": [
+          82,
+          140
+        ],
+        "related": [
+          "코스피",
+          "코스닥",
+          "삼성전자",
+          "SK하이닉스",
+          "S&P500",
+          "나스닥"
+        ]
+      },
+      {
+        "topic": "엔비디아 14% 급락, SEC 조사",
+        "why": "AI 투매 원인",
+        "headline_ids": [
+          138,
+          112
+        ],
+        "related": []
+      },
+      {
+        "topic": "앤트로픽 상장 이틀째 8.5% 급락",
+        "why": "AI 투매",
+        "headline_ids": [
+          146
+        ],
+        "related": []
+      },
+      {
+        "topic": "F4, 18년 만에 증안펀드 가동 준비 착수",
+        "why": "당국 대응",
+        "headline_ids": [
+          1,
+          7
+        ],
+        "related": []
+      },
+      {
+        "topic": "이번 주 한은 기준금리 결정, 美 PCE 물가, 24일 엠비디 상장",
+        "why": "이번 주 일정",
+        "headline_ids": [
+          136,
+          66,
+          198
+        ],
+        "related": []
+      },
+      {
+        "topic": "대만 직전 종가 미만 공매도 금지",
+        "why": "해외 당국 대응",
+        "headline_ids": [
+          118
+        ],
+        "related": []
+      }
+    ],
+    "term": "증안펀드",
+    "term_explain": "급락장에서 금융권이 돈을 모아 주식을 사들이는 기금",
+    "mood": "공포"
+  },
+  "quotes": [
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 4869.96,
+      "prev_close": 5137.89013671875,
+      "change_pct": -5.214789136963915,
+      "date": "2026-11-20",
+      "price_text": "4,869.96",
+      "change_text": "-5.21%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 645.68,
+      "prev_close": 684.8099975585938,
+      "change_pct": -5.713993326338052,
+      "date": "2026-11-20",
+      "price_text": "645.68",
+      "change_text": "-5.71%"
+    },
+    {
+      "symbol": "005930.KS",
+      "name": "삼성전자",
+      "kind": "krw",
+      "price": 183100.0,
+      "prev_close": 196900.0,
+      "change_pct": -7.008633824276278,
+      "date": "2026-11-20",
+      "price_text": "183,100원",
+      "change_text": "-7.01%"
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스",
+      "kind": "krw",
+      "price": 1113000.0,
+      "prev_close": 1183000.0,
+      "change_pct": -5.917159763313606,
+      "date": "2026-11-20",
+      "price_text": "1,113,000원",
+      "change_text": "-5.92%"
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 6910.39,
+      "prev_close": 7175.830078125,
+      "change_pct": -3.699085335565211,
+      "date": "2026-11-20",
+      "price_text": "6,910.39",
+      "change_text": "-3.70%"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 22617.732,
+      "prev_close": 23879.19921875,
+      "change_pct": -5.282703189475024,
+      "date": "2026-11-20",
+      "price_text": "22,617.73",
+      "change_text": "-5.28%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "'5천피' 무너지고 美증시 급락…'AI 투매' 추가 충격오나",
+      "link": "https://www.yna.co.kr/view/AKR20261121000200008",
+      "source": "연합뉴스 경제",
+      "published": "2026-11-21T21:00:06+00:00"
+    },
+    {
+      "title": "나스닥, 기술주 매도에 5.3% 폭락…다우·S&P500도 조정 진입(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261121009252072",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-11-20T22:22:18+00:00"
+    },
+    {
+      "title": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis",
+      "link": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+      "source": "CNBC",
+      "published": "2026-11-20T22:59:33+00:00"
+    },
+    {
+      "title": "시장 급락 초래한 엔비디아 'SEC 조사'...\"AI 순환 금융도 주시\"",
+      "link": "https://www.hankyung.com/article/202611211609i",
+      "source": "한국경제 증권",
+      "published": "2026-11-21T11:34:03+00:00"
+    },
+    {
+      "title": "앤트로픽, 상장 이틀째 8.5% 급락…장중 공모가까지 떨어지기도",
+      "link": "https://www.yna.co.kr/view/AKR20261121011100091",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-11-20T21:33:37+00:00"
+    },
+    {
+      "title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261122044351002",
+      "source": "연합뉴스 경제",
+      "published": "2026-11-22T12:51:42+00:00"
+    },
+    {
+      "title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261122044300002",
+      "source": "연합뉴스 경제",
+      "published": "2026-11-22T09:42:20+00:00"
+    },
+    {
+      "title": "[다음주 경제] 숨 고르기 한 기준금리, 인상할까…한은 성장률 전망은",
+      "link": "https://www.yna.co.kr/view/AKR20261121014700002",
+      "source": "연합뉴스 경제",
+      "published": "2026-11-20T23:36:08+00:00"
+    },
+    {
+      "title": "[뉴욕증시-주간전망] AI 투매에 흔들린 월가…PCE 물가 분수령",
+      "link": "https://www.yna.co.kr/view/AKR20261122004800009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-11-21T22:00:00+00:00"
+    },
+    {
+      "title": "'의료용 기기 제조업' 엠비디, 코스닥 신규상장…24일 첫 거래",
+      "link": "https://www.yna.co.kr/view/AKR20261120143600008",
+      "source": "연합뉴스 경제",
+      "published": "2026-11-20T07:35:20+00:00"
+    },
+    {
+      "title": "대만, 잇단 급락장에 \"직전 거래일 종가 미만 공매도 금지\"",
+      "link": "https://www.yna.co.kr/view/AKR20261121044000083",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-11-21T08:36:39+00:00"
+    },
+    {
+      "title": "대만은 공매도 빗장 걸었는데…개미들 \"우리 당국은 뭐하나\"",
+      "link": "https://www.hankyung.com/article/2026112115757",
+      "source": "한국경제 증권",
+      "published": "2026-11-21T10:57:59+00:00"
+    }
+  ]
+}
