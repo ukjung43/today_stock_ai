@@ -79,6 +79,10 @@ def _gather(args, cfg):
         _github_summary(f"⏸️ {quotes[0].name} 오늘 시세 없음 (마지막 {quotes[0].date})")
         return None
 
+    # The night post carries today's Korean close; an older close must not read as today's.
+    today_only = {s["symbol"] for s in slot["symbols"] if s.get("today_only")}
+    quotes = [q for q in quotes if q.symbol not in today_only or q.date == now.date().isoformat()]
+
     feeds = cfg["news"]["feeds"] + slot.get("extra_feeds", [])
     headlines = fetch_headlines(feeds, slot["news_hours"], slot.get("max_items", cfg["news"]["max_items"]))
     return slot, now, today, quotes, headlines
