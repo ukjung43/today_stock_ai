@@ -91,20 +91,37 @@ def _kst(published: str) -> str:
         return "시각 모름"
 
 
-def _context(slot: dict, today: str, quotes: list[Quote], headlines: list[Headline], recent: list[str]) -> str:
+def _site_block(site: dict | None) -> str:
+    """The site's AI record. None (the API team) leaves the block out; {} leaves it empty."""
+    if site is None:
+        return ""
+    body = json.dumps(site, ensure_ascii=False, indent=1) + "\n" if site else ""
+    return (
+        "<site_data> (오늘의 국장 사이트 AI 관찰 기록. tradeDate 거래일, candidateCount 관찰 후보 수, "
+        "returnText 장 마감 결과, performanceStatus 검증 상태. 비어 있으면 🤖 줄은 빼기)\n"
+        f"{body}</site_data>\n\n"
+    )
+
+
+def _context(
+    slot: dict, today: str, quotes: list[Quote], headlines: list[Headline], recent: list[str], site: dict | None = None
+) -> str:
     data = [q.to_dict() for q in quotes]
     lines = [f"{i}. [{_kst(h.published)}] [{h.source}] {h.title}" for i, h in enumerate(headlines, 1)]
     return (
         f"오늘은 {today}이고, 쓸 글은 '{slot['title']}' ({slot['label']}) 이에요.\n\n"
         f"<market_data>\n{json.dumps(data, ensure_ascii=False, indent=1)}\n</market_data>\n\n"
-        "<headlines> (번호. [기사 시각, 한국 시간] [언론사] 제목)\n" + "\n".join(lines) + "\n</headlines>\n\n"
+        + _site_block(site)
+        + "<headlines> (번호. [기사 시각, 한국 시간] [언론사] 제목)\n" + "\n".join(lines) + "\n</headlines>\n\n"
         "<recent_first_lines>\n" + "\n".join(recent) + "\n</recent_first_lines>"
     )
 
 
-def check_written(cfg: dict, today: str, quotes: list[Quote], headlines: list[Headline], written: Written) -> list[str]:
+def check_written(
+    cfg: dict, today: str, quotes: list[Quote], headlines: list[Headline], written: Written, site: dict | None = None
+) -> list[str]:
     """Rule checks shared by the API team and posts Claude Code writes by hand."""
-    allowed = allowed_numbers(quotes, headlines, _always_allowed(cfg, today))
+    allowed = allowed_numbers(quotes, headlines, _always_allowed(cfg, today), site)
     banned, limits = cfg["safety"]["banned"], cfg["post"]
     return (
         find_problems(written.post, allowed, banned, limits["max_chars"])

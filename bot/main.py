@@ -21,6 +21,7 @@ from .card import render_card
 from .config import KST, ROOT, load_config
 from .market import Quote, fetch_quotes, is_krx_trading_day
 from .news import Headline, fetch_headlines
+from .site_data import fetch_site_data
 from .threads import ThreadsClient, exchange_for_long_lived_token, refresh_long_lived_token
 from .writer import Written, _context, check_written, write_with_claude, write_with_template
 
@@ -107,15 +108,17 @@ def cmd_prepare(args, cfg) -> int:
     draft_dir = Path(args.out) / f"{now:%Y-%m-%d}-{args.slot}"
     draft_dir.mkdir(parents=True, exist_ok=True)
     recent = _recent_first_lines()
+    site = fetch_site_data(cfg["site"], args.slot, now.date())
     context = {
         "slot": args.slot,
         "created_at": now.isoformat(),
         "today": today,
         "quotes": [q.to_dict() for q in quotes],
         "headlines": [h.to_dict() for h in headlines],
+        "site_data": site,
     }
     (draft_dir / "context.json").write_text(json.dumps(context, ensure_ascii=False, indent=2), encoding="utf-8")
-    (draft_dir / "context.md").write_text(_context(slot, today, quotes, headlines, recent), encoding="utf-8")
+    (draft_dir / "context.md").write_text(_context(slot, today, quotes, headlines, recent, site), encoding="utf-8")
     print(f"준비 완료: {draft_dir.as_posix()}/context.md")
     return 0
 
@@ -132,20 +135,30 @@ def cmd_finish(args, cfg) -> int:
         post=data["post"], reply=data["reply"], card_comment=data["card_comment"],
         used_headlines=data.get("used_headlines", []), brief=data.get("brief", {}), attempts=data.get("attempts", 1),
     )
-    written.problems = check_written(cfg, context["today"], quotes, headlines, written)
+    written.problems = check_written(cfg, context["today"], quotes, headlines, written, context.get("site_data") or {})
     now = datetime.fromisoformat(context["created_at"])
     return _save(draft_dir.parent, context["slot"], cfg, now, context["today"], quotes, headlines, written)
+
+
+def _with_site_link(cfg, slot_name: str, reply: str) -> tuple[str, list[str]]:
+    """Adds the slot's fixed site line to the end of the first comment. Links never go in the post itself."""
+    line = cfg["site"].get("links", {}).get(slot_name)
+    if not line:
+        return reply, []
+    full = f"{reply}\n\n{line}"
+    problems = [f"첫 댓글 링크 줄에 금지 표현이 있어요: '{w}'" for w in cfg["safety"]["banned"] if w in line]
+    limit = cfg["post"]["threads_max_chars"]
+    if len(full) > limit:
+        problems.append(f"링크까지 붙인 첫 댓글이 {len(full)}자예요. Threads 한도 {limit}자를 넘어요.")
+    return full, problems
 
 
 def _save(out, slot_name: str, cfg, now: datetime, today: str, quotes, headlines, written) -> int:
     slot = cfg["slots"][slot_name]
     draft_dir = Path(out) / f"{now:%Y-%m-%d}-{slot_name}"
     render_card(draft_dir / "card.png", slot, today, quotes, written.card_comment, cfg["site"]["handle"])
-    site = cfg["site"]
-    reply = written.reply
-    # The site link only goes on some posts; every reply carries the extra explanation.
-    if slot_name in site.get("link_slots", []) and WEEKDAYS[now.weekday()] in site.get("link_weekdays", []):
-        reply += f"\n\n'오늘의 국장'에서 더 보기 🐾\n{site['url']}"
+    reply, link_problems = _with_site_link(cfg, slot_name, written.reply)
+    written.problems = written.problems + link_problems
     used = [headlines[i - 1] for i in written.used_headlines if 0 < i <= len(headlines)]
     record = {
         "slot": slot_name,

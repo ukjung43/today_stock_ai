@@ -2,11 +2,24 @@
 # 여기만 바꾸면 대부분의 동작을 조절할 수 있어요.
 
 [site]
-# 첫 댓글은 보통 추가 설명만 달고, 아래 요일의 아래 글에만 끝에 이 링크를 붙여요.
 url = "https://todaygukjang.kr/"
-link_weekdays = ["화", "금"]
-link_slots = ["evening"]
 handle = "today_stock.ai"
+
+# 첫 댓글 맨 끝에 매일 붙이는 사이트 링크 줄 (글 종류별로 고정 문구). 본문에는 링크를 넣지 않아요.
+# 여기 없는 글 종류(점심·퇴근길, 예약 꺼짐)는 링크 없이 추가 설명만 달아요.
+[site.links]
+morning = "오늘 AI 관찰 후보 보기 👉 https://todaygukjang.kr/top5"
+evening = "오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/"
+weekend = "지난주 AI 관찰 기록 전체 👉 https://todaygukjang.kr/performance/history"
+
+# prepare 때 사이트 공개 API에서 숫자 몇 개만 읽어 context.md 의 <site_data> 에 넣어요 (종목 이름은 안 가져와요).
+# 오늘 거래일 자료가 아니거나, 상태가 아래 정상 값이 아니거나, 장 마감 결과가 비어 있으면 <site_data> 는 비워요.
+[site.data]
+api = "https://todaygukjang.kr/api/dashboard"
+timeout = 8
+slots = ["morning", "evening"]
+# 사이트 화면이 '정상'으로 보여주는 dataStatusCode 값들 (PARTIAL·STALE 등은 비움)
+ok_codes = ["VALID", "FRESH", "NORMAL", "CONNECTED", "OK", "COMPLETE"]
 
 [claude]
 model = "claude-opus-5-5"
@@ -24,7 +37,8 @@ effort = "medium"
 
 [post]
 max_chars = 450        # Threads 한도는 500자
-reply_max_chars = 300
+reply_max_chars = 300  # 작가가 쓰는 첫 댓글. 사이트 링크 줄은 이 뒤에 따로 붙어요
+threads_max_chars = 500  # 링크 줄까지 붙인 첫 댓글이 이걸 넘으면 올리지 않아요
 card_comment_max_chars = 25
 # 승인이 늦어져서 이 시간보다 오래된 초안은 올리지 않아요
 max_draft_age_hours = 3
@@ -123,4 +137,5 @@ banned = [
   "매수하세요", "매도하세요", "사세요", "파세요", "담으세요", "추천주", "추천 종목",
   "목표가", "급등 예정", "오를 종목", "무조건", "수익 보장", "리딩", "따라 사",
   "매수 추천", "매도 추천", "지금 사", "풀매수",
+  "추천 TOP5", "적중", "적중률",
 ]
