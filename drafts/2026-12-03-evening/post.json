@@ -1,0 +1,181 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-03T22:07:29.234171+09:00",
+  "post": "빅테크가 양자컴에도 안 뚫리는 암호로 바꾸자고 하자 비트코인이 미끄러졌읍니다 🔐 나스닥100 선물 -1.32%\n\n🇰🇷 오늘 국장 마감: 코스피 +3.17%, 코스닥 +3.27%. 외국인·연기금 쌍끌이에 6거래일 연속 상승\n\n📌 오늘 밤 볼 것\n• NSA 경고 뒤 빅테크가 양자컴 대비 암호 전환 촉구, 비트코인 급락\n\n👀 미장 뉴스 탄 종목\n• 세일즈포스 — 실적·매출 전망이 약해 10% 하락세\n• 록히드마틴 — 방산 수요 급증 속 더 싼 장거리 타격 미사일 공개\n\n오늘 밤 한 줄 → 국장은 웃고 끝, 밤엔 '암호'가 시장을 흔드는 중\n🐱 깨알 상식: 쌍끌이 — 외국인·기관이 함께 사는 것\n💬 양자컴퓨터 얘기, 오늘 처음 들으셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n양자컴퓨터는 지금 컴퓨터와 다른 방식으로 계산하는 차세대 컴퓨터.\n양자내성 암호는 그런 컴퓨터가 나와도 풀기 어렵게 만든 암호예오.\n헤드라인에선 이 '양자 보안' 걱정이 커지면서 비트코인까지 크게 빠졌다고 해요.\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "암호 경고에 코인이 휘청",
+  "problems": [],
+  "attempts": 3,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피, 외국인·연기금 동반 매수로 6거래일 연속 올라 5,500선 회복",
+        "why": "오늘 국장 마감의 가장 큰 이유",
+        "headline_ids": [
+          32,
+          93,
+          96
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "NSA 사이버보안 경고 뒤 빅테크가 양자내성 암호 전환 촉구, 시장이 암호 문제로 놀람, 비트코인 급락",
+        "why": "기술·암호화폐 쪽 투자심리를 흔든 오늘 밤 가장 큰 이슈. 비트코인 하락폭은 헤드라인끼리 표현이 엇갈림(13% vs 11%대)",
+        "headline_ids": [
+          2,
+          5,
+          11,
+          13
+        ],
+        "related": [
+          "나스닥100 선물",
+          "S&P500 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 세일즈포스 — 약한 실적·매출 전망에 주가 10% 하락",
+        "why": "미국 소프트웨어 대형주 실적",
+        "headline_ids": [
+          30
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 록히드마틴 — 방산 수요 급증 속 더 저렴한 장거리 타격 미사일 공개",
+        "why": "미국 방산 대형주 소식",
+        "headline_ids": [
+          16
+        ],
+        "related": [
+          "S&P500 선물"
+        ]
+      }
+    ],
+    "term": "쌍끌이",
+    "term_explain": "외국인·기관이 함께 사는 것",
+    "mood": "엇갈림"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7321.5,
+      "prev_close": 7414.75,
+      "change_pct": -1.2576283758724216,
+      "date": "2026-12-03",
+      "price_text": "7,321.50",
+      "change_text": "-1.26%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 27054.25,
+      "prev_close": 27415.0,
+      "change_pct": -1.3158854641619588,
+      "date": "2026-12-03",
+      "price_text": "27,054.25",
+      "change_text": "-1.32%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1321.12,
+      "prev_close": 1326.3,
+      "change_pct": -0.39056020508181355,
+      "date": "2026-12-03",
+      "price_text": "1,321.12원",
+      "change_text": "-0.39%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 91.04,
+      "prev_close": 92.66,
+      "change_pct": -1.7483272177854392,
+      "date": "2026-12-03",
+      "price_text": "$91.04",
+      "change_text": "-1.75%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5518.27,
+      "prev_close": 5348.85986328125,
+      "change_pct": 3.167219576674918,
+      "date": "2026-12-03",
+      "price_text": "5,518.27",
+      "change_text": "+3.17%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 756.13,
+      "prev_close": 732.2000122070312,
+      "change_pct": 3.268231001640909,
+      "date": "2026-12-03",
+      "price_text": "756.13",
+      "change_text": "+3.27%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "source": "CNBC",
+      "published": "2026-12-03T13:03:24+00:00"
+    },
+    {
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "source": "CNBC",
+      "published": "2026-12-03T12:17:50+00:00"
+    },
+    {
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "source": "CNBC",
+      "published": "2026-12-03T11:46:16+00:00"
+    },
+    {
+      "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
+      "link": "https://www.yna.co.kr/view/AKR20261203193600002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-03T11:45:20+00:00"
+    },
+    {
+      "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+      "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+      "source": "CNBC",
+      "published": "2026-12-03T11:36:48+00:00"
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-03T09:16:06+00:00"
+    },
+    {
+      "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
+      "link": "https://www.hankyung.com/article/2026120383011",
+      "source": "한국경제 증권",
+      "published": "2026-12-03T09:08:02+00:00"
+    },
+    {
+      "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261203156000008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-03T07:20:19+00:00"
+    }
+  ]
+}
