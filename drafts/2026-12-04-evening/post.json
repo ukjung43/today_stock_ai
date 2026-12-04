@@ -1,0 +1,204 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-04T22:28:02.434847+09:00",
+  "post": "오픈AI 성장정체 우려에 국장 사이드카가 출동했읍니다 🚨 코스피 -5.01%\n\n🇰🇷 오늘 국장 마감: 코스피 -5.01%, 코스닥 -5.92%. 오픈AI 쇼크에 7일 랠리 종료\n\n📌 오늘 밤 볼 것\n• 오픈AI 4분기 매출 부진 보도에 미국 칩주 급락\n• 트럼프, 연준 회의 앞두고 워시에게 전화 받았다고 밝혀\n\n👀 미장 뉴스 탄 종목\n• 엔비디아 — 젠슨 황의 혹독한 청문회는 시작일 뿐이란 분석\n• 테슬라 — 머스크가 사이버캡 위험 경고\n\n오늘 밤 한 줄 → 오픈AI 뉴스가 국장 반도체와 미국 칩주를 함께 흔드는 중\n🐱 깨알 상식: 사이드카 — 시장이 급할 때 프로그램 매매를 잠깐 멈추는 장치\n💬 사이드카 알림, 오늘 직접 보셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n주말에도 미국 뉴스는 쌓여오. 다음 장 열리기 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n국장에선 오픈AI 성장정체 우려에 암호 공포까지 겹치며 외국인이 1.4조를 팔았어오.\n매도 사이드카는 프로그램 매도를 잠깐 멈추게 하는 장치예요.\n따로, WSJ가 오픈AI 4분기 매출 부진을 보도한 뒤 미국 칩주와 네오클라우드가 급락했대요.\n네오클라우드는 AI용 컴퓨팅을 빌려주는 신생 클라우드 회사예요.\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "오픈AI 쇼크가 바다 건너왔다",
+  "problems": [],
+  "attempts": 2,
+  "brief": {
+    "issues": [
+      {
+        "topic": "오픈AI 성장 정체 우려에 코스피·코스닥 5% 급락, 매도 사이드카 발동, 7거래일 만에 상승세 꺾임, 외국인 1.4조 매도",
+        "why": "오늘 국장 마감의 가장 큰 이유",
+        "headline_ids": [
+          33,
+          53,
+          64,
+          72,
+          84,
+          88
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "WSJ의 오픈AI 4분기 매출 부진 보도에 미국 네오클라우드·칩주 급락",
+        "why": "AI·반도체 투자심리를 흔든 오늘 밤 가장 큰 이슈",
+        "headline_ids": [
+          14
+        ],
+        "related": [
+          "나스닥100 선물",
+          "S&P500 선물"
+        ]
+      },
+      {
+        "topic": "트럼프, 연준 회의 앞두고 워시에게서 전화 받았다고 밝힘",
+        "why": "연준 회의를 앞둔 금리 관련 소식",
+        "headline_ids": [
+          1
+        ],
+        "related": [
+          "S&P500 선물",
+          "원/달러 환율"
+        ]
+      },
+      {
+        "topic": "[종목] 엔비디아 — 젠슨 황의 혹독한 의회 청문회는 시작일 뿐이라는 분석",
+        "why": "AI 반도체 대장주 소식",
+        "headline_ids": [
+          5
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 테슬라 — 머스크가 사이버캡 위험을 경고",
+        "why": "미국 대형주 소식",
+        "headline_ids": [
+          6
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      }
+    ],
+    "term": "사이드카",
+    "term_explain": "시장이 급하게 움직이면 프로그램 매매를 잠깐 멈추는 장치",
+    "mood": "패닉"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7375.0,
+      "prev_close": 7415.5,
+      "change_pct": -0.5461533274897179,
+      "date": "2026-12-04",
+      "price_text": "7,375.00",
+      "change_text": "-0.55%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 27223.75,
+      "prev_close": 27656.5,
+      "change_pct": -1.564731618245263,
+      "date": "2026-12-04",
+      "price_text": "27,223.75",
+      "change_text": "-1.56%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1318.55,
+      "prev_close": 1317.52,
+      "change_pct": 0.07817718137106411,
+      "date": "2026-12-04",
+      "price_text": "1,318.55원",
+      "change_text": "+0.08%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 90.85,
+      "prev_close": 92.94,
+      "change_pct": -2.248762642565094,
+      "date": "2026-12-04",
+      "price_text": "$90.85",
+      "change_text": "-2.25%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5241.55,
+      "prev_close": 5518.27001953125,
+      "change_pct": -5.01461542388888,
+      "date": "2026-12-04",
+      "price_text": "5,241.55",
+      "change_text": "-5.01%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 711.39,
+      "prev_close": 756.1300048828125,
+      "change_pct": -5.916972556821953,
+      "date": "2026-12-04",
+      "price_text": "711.39",
+      "change_text": "-5.92%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "source": "CNBC",
+      "published": "2026-12-04T13:25:44+00:00"
+    },
+    {
+      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "source": "CNBC",
+      "published": "2026-12-04T12:26:31+00:00"
+    },
+    {
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "source": "CNBC",
+      "published": "2026-12-04T12:21:01+00:00"
+    },
+    {
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC",
+      "published": "2026-12-04T10:35:14+00:00"
+    },
+    {
+      "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+      "link": "https://www.hankyung.com/article/2026120405841",
+      "source": "한국경제 증권",
+      "published": "2026-12-04T08:43:01+00:00"
+    },
+    {
+      "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다",
+      "link": "https://www.hankyung.com/article/202612040207i",
+      "source": "한국경제 증권",
+      "published": "2026-12-04T07:56:04+00:00"
+    },
+    {
+      "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
+      "link": "https://www.hankyung.com/article/202612040346i",
+      "source": "한국경제 증권",
+      "published": "2026-12-04T07:31:15+00:00"
+    },
+    {
+      "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261204135100008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-04T07:25:04+00:00"
+    },
+    {
+      "title": "오픈AI발 악재에 멈춰선 코스피…7일만에 랠리 종료(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261204049351008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-04T07:00:44+00:00"
+    },
+    {
+      "title": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261204041351008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-04T06:55:55+00:00"
+    }
+  ]
+}
