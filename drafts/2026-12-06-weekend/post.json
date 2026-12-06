@@ -1,0 +1,202 @@
+{
+  "slot": "weekend",
+  "created_at": "2026-12-06T21:05:35.717596+09:00",
+  "post": "젠슨 황은 청문회서 '기억 안 나', 제 계좌는 기억하기 싫읍니다 🫥 코스피 -5.01%\n\n📌 12/4(목) 마감\n• 코스피 5,241.55·코스닥 -5.92%\n• 삼성전자 -6.07%·SK하이닉스 -6.28%\n• 같은 날 밤 S&P500 -1.47%·나스닥 -2.37%\n\n📰 놓쳤을 수도 있는 뉴스\n• 비트코인 양자 공포에 한 달 만에 반토막\n• 엔비디아 분기보고서 제출 지연\n\n🗓 내일부터 볼 것\n• 올해 마지막 FOMC·점도표, 美 CPI, 네 마녀의 날\n• 나스닥 23시간 거래 시작\n\n주말 한 줄 → 내년 성장률 전망, 한은 4.1% vs 노무라 2.9%\n\n🐱 깨알 상식: 점도표 — 연준 위원들의 금리 예상을 점으로 찍은 표\n\n💬 점도표, 들어보셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n내일부터 또 출근길마다 국장 정리 배달해오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#FOMC",
+  "reply": "🐱 한 번 더 풀어보면\n이번 주는 미국 금리 결정(올해 마지막 FOMC)과 물가(CPI) 발표가 같이 몰려 있어요\n점도표는 연준 위원들이 앞으로 금리를 어디쯤으로 보는지 점으로 찍은 표라, 금리 방향 힌트로 많이 봐요\n'네 마녀의 날'은 지수·개별주식의 선물과 옵션 만기가 한날에 겹치는 날이에요. 거래가 몰려 출렁이기 쉬운 날로 알려져 있어요\n\n지난주 AI 관찰 기록 전체 👉 https://todaygukjang.kr/performance/history",
+  "card_comment": "계좌는 기억하기 싫음",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "젠슨 황, 비공개 청문회서 핵심 내용 기억 못 한다 답변",
+        "why": "엔비디아 리스크",
+        "headline_ids": [
+          107,
+          112
+        ],
+        "related": []
+      },
+      {
+        "topic": "12/4(목) 국장 급락, 같은 날 밤 미장 하락",
+        "why": "지난주 마무리",
+        "headline_ids": [
+          93,
+          123
+        ],
+        "related": [
+          "코스피",
+          "코스닥",
+          "삼성전자",
+          "SK하이닉스",
+          "S&P500",
+          "나스닥"
+        ]
+      },
+      {
+        "topic": "비트코인 양자 공포에 한 달 만에 반토막",
+        "why": "주말 뉴스",
+        "headline_ids": [
+          99,
+          102
+        ],
+        "related": []
+      },
+      {
+        "topic": "엔비디아 10-Q 지연, 황 증언 불안",
+        "why": "주말 뉴스",
+        "headline_ids": [
+          86
+        ],
+        "related": []
+      },
+      {
+        "topic": "이번 주 마지막 FOMC·점도표, CPI, 네 마녀의 날, 나스닥 23시간 거래",
+        "why": "이번 주 일정",
+        "headline_ids": [
+          16,
+          71,
+          126,
+          82,
+          128
+        ],
+        "related": []
+      },
+      {
+        "topic": "내년 성장률 전망 한은 4.1% vs 노무라 2.9%",
+        "why": "엇갈린 전망",
+        "headline_ids": [
+          88
+        ],
+        "related": []
+      }
+    ],
+    "term": "점도표",
+    "term_explain": "연준 위원들의 금리 예상을 점으로 찍은 표",
+    "mood": "관망"
+  },
+  "quotes": [
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5241.55,
+      "prev_close": 5518.27001953125,
+      "change_pct": -5.01461542388888,
+      "date": "2026-12-04",
+      "price_text": "5,241.55",
+      "change_text": "-5.01%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 711.39,
+      "prev_close": 756.1300048828125,
+      "change_pct": -5.916972556821953,
+      "date": "2026-12-04",
+      "price_text": "711.39",
+      "change_text": "-5.92%"
+    },
+    {
+      "symbol": "005930.KS",
+      "name": "삼성전자",
+      "kind": "krw",
+      "price": 188800.0,
+      "prev_close": 201000.0,
+      "change_pct": -6.069651741293535,
+      "date": "2026-12-04",
+      "price_text": "188,800원",
+      "change_text": "-6.07%"
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스",
+      "kind": "krw",
+      "price": 1253000.0,
+      "prev_close": 1337000.0,
+      "change_pct": -6.282722513089,
+      "date": "2026-12-04",
+      "price_text": "1,253,000원",
+      "change_text": "-6.28%"
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7297.07,
+      "prev_close": 7405.97998046875,
+      "change_pct": -1.4705681186820696,
+      "date": "2026-12-04",
+      "price_text": "7,297.07",
+      "change_text": "-1.47%"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 24186.78,
+      "prev_close": 24773.01953125,
+      "change_pct": -2.3664435839583,
+      "date": "2026-12-04",
+      "price_text": "24,186.78",
+      "change_text": "-2.37%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+      "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "source": "CNBC",
+      "published": "2026-12-05T13:52:30+00:00"
+    },
+    {
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC",
+      "published": "2026-12-05T21:18:36+00:00"
+    },
+    {
+      "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+      "link": "https://www.yna.co.kr/view/AKR20261206002000091",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-05T18:46:47+00:00"
+    },
+    {
+      "title": "뉴욕·상하이 증시…올 마지막 FOMC, 점도표에 쏠린 눈",
+      "link": "https://www.hankyung.com/article/2026120623321",
+      "source": "한국경제 증권",
+      "published": "2026-12-06T08:27:11+00:00"
+    },
+    {
+      "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+      "link": "https://www.yna.co.kr/view/AKR20261206006100009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-05T22:00:00+00:00"
+    },
+    {
+      "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+      "link": "https://www.hankyung.com/article/202612040847i",
+      "source": "한국경제 증권",
+      "published": "2026-12-05T02:00:05+00:00"
+    },
+    {
+      "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+      "link": "https://www.yna.co.kr/view/AKR20261205032800008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-05T21:25:02+00:00"
+    },
+    {
+      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+      "link": "https://www.yna.co.kr/view/AKR20261205027400009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-05T01:43:43+00:00"
+    },
+    {
+      "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261205040600002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-05T21:11:01+00:00"
+    }
+  ]
+}
