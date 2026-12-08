@@ -1,0 +1,186 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-08T22:07:28.911088+09:00",
+  "post": "JP모건이 내년 코스피 전망을 12,500→7,200으로 깎았대오, 제 기대치는 늘 세일가 🙃 코스피 +2.00%\n🇰🇷 오늘 국장 마감: 코스피 +2.00%, 코스닥 +3.15%, 기관 매수·SK하이닉스 자사주 매입에 반등\n\n📌 오늘 밤 볼 것\n• FOMC 개막, 환율 지금 1,318.78원\n• CNBC 설문: 12월 금리 인상 예상, 물가 걱정에 봄 추가 인상 가능성\n\n👀 미장 뉴스 탄 종목\n• 코어위브 — 제인스트리트가 약 4조원 증권투자\n• 마이크로소프트 — 사장 \"AI 통제 벗어나는 중\", 안전 규제 촉구\n\n오늘 밤 한 줄 → 국장에선 환율이 FOMC와 연결돼오\n🐱 깨알 상식: FOMC — 미국 기준금리 정하는 회의\n💬 FOMC 알고 계셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#금리",
+  "reply": "🐱 한 번 더 풀어보면\nCNBC 설문 응답자들은 이번 12월 인상에 이어 봄까지 한 번 더 올릴 수 있다고 봤어오\n오늘 원/달러 환율이 오른 건 FOMC 경계감 때문이라는 기사가 나왔어오\n경계감은 큰 발표 결과를 모르니 미리 조심하는 마음이에오\n그래서 회의 결과가 나오기 전부터 환율이 먼저 움직이기도 해오\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "전망은 깎여도 오늘은 반등",
+  "problems": [],
+  "attempts": 2,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피 2% 반등 마감 — 기관 순매수·SK하이닉스 자사주 매입",
+        "why": "3거래일 만의 상승 마감, 번스타인 쇼크를 이겼다는 평가",
+        "headline_ids": [
+          78,
+          44,
+          88
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "JP모건, 내년 코스피 전망 12,500→7,200 하향",
+        "why": "변동성 부담을 이유로 눈높이를 크게 낮춤",
+        "headline_ids": [
+          15,
+          13
+        ],
+        "related": [
+          "코스피"
+        ]
+      },
+      {
+        "topic": "FOMC 개막, CNBC 설문은 12월 인상 뒤 봄까지 추가 인상 전망",
+        "why": "FOMC 경계감에 원/달러 환율이 오름",
+        "headline_ids": [
+          16,
+          2,
+          70
+        ],
+        "related": [
+          "원/달러 환율",
+          "S&P500 선물",
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 코어위브 — 제인스트리트가 약 4조원 증권투자",
+        "why": "AI 인프라 회사에 대형 투자",
+        "headline_ids": [
+          91
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 마이크로소프트 — 사장 'AI가 통제를 벗어나는 중', 안전 규제 촉구",
+        "why": "빅테크가 AI 규제를 직접 요구",
+        "headline_ids": [
+          4
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      }
+    ],
+    "term": "FOMC",
+    "term_explain": "미국 기준금리를 정하는 회의",
+    "mood": "관망"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7261.25,
+      "prev_close": 7231.25,
+      "change_pct": 0.4148660328435527,
+      "date": "2026-12-08",
+      "price_text": "7,261.25",
+      "change_text": "+0.41%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 26679.5,
+      "prev_close": 26490.75,
+      "change_pct": 0.7125128582618379,
+      "date": "2026-12-08",
+      "price_text": "26,679.50",
+      "change_text": "+0.71%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1318.78,
+      "prev_close": 1312.5,
+      "change_pct": 0.4784761904761847,
+      "date": "2026-12-08",
+      "price_text": "1,318.78원",
+      "change_text": "+0.48%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 90.75,
+      "prev_close": 89.89,
+      "change_pct": 0.9567248859717381,
+      "date": "2026-12-08",
+      "price_text": "$90.75",
+      "change_text": "+0.96%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5328.41,
+      "prev_close": 5223.93994140625,
+      "change_pct": 1.999832688842651,
+      "date": "2026-12-08",
+      "price_text": "5,328.41",
+      "change_text": "+2.00%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 729.53,
+      "prev_close": 707.27001953125,
+      "change_pct": 3.1473100589648917,
+      "date": "2026-12-08",
+      "price_text": "729.53",
+      "change_text": "+3.15%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "코스피, 기관 순매수·SK하닉 자사주 매입에 2% 올라 5,328 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261208136551008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-08T07:12:11+00:00"
+    },
+    {
+      "title": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\"",
+      "link": "https://www.yna.co.kr/view/AKR20261208180200008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-08T10:10:07+00:00"
+    },
+    {
+      "title": "FOMC 개막…점도표에 따른 채권 투자 전략은",
+      "link": "https://www.hankyung.com/article/202612087574i",
+      "source": "한국경제 증권",
+      "published": "2026-12-08T09:56:14+00:00"
+    },
+    {
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "source": "CNBC",
+      "published": "2026-12-08T12:35:41+00:00"
+    },
+    {
+      "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+      "link": "https://www.yna.co.kr/view/AKR20261208144400002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-08T07:25:28+00:00"
+    },
+    {
+      "title": "제인스트리트, 코어위브에 약 4조원 증권투자",
+      "link": "https://www.yna.co.kr/view/AKR20261208140100009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-08T06:55:26+00:00"
+    },
+    {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-08T12:00:01+00:00"
+    }
+  ]
+}
