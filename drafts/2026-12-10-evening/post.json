@@ -1,0 +1,203 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-10T22:07:14.481578+09:00",
+  "post": "FOMC·엔비디아 보고서 고비 넘기고 \"최악은 피했다\", 제 계좌도 한숨 돌렸읍니다 😌 코스피 +1.71%\n🇰🇷 오늘 국장 마감: 코스피 +1.71%, 코스닥 +1.26%, 미국 반도체 강세 덕\n\n📌 오늘 밤 볼 것\n• CNBC/NRF 집계 미국 소매판매 증가율 18개월 만에 최저, 연말 쇼핑은 계속\n• S&P500 선물 -0.56%, 나스닥100 선물 -0.89% (장중)\n\n👀 미장 뉴스 탄 종목\n• 어도비 — 매출 전망 예상 하회에 급락\n• MS — 클라우드 EU 규제에 반년 만에 최대 낙폭\n\n오늘 밤 한 줄 → 국장 반도체는 엔비디아와 연결돼오\n🐱 깨알 상식: 분기 보고서 — 석 달마다 내는 성적표\n💬 분기 보고서, 직접 열어본 적 있으세오?\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n엔비디아가 분기 보고서를 늦게 냈다\n보고서가 나오면서 '최악의 경우'는 지워졌다는 평가가 나왔다\n다만 젠슨 황 관련 문제는 아직 남아 있대오\n국장에선 오늘 미국 반도체 강세에 삼성전자·SK하이닉스가 올랐어오\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "최악은 피한 반도체",
+  "problems": [],
+  "attempts": 2,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피 1.71% 상승 마감 — 미국 반도체 강세, FOMC·엔비디아 분기 보고서 고비 넘김",
+        "why": "'최악은 피했다'는 안도에 반도체 대형주가 오름",
+        "headline_ids": [
+          64,
+          61,
+          25,
+          70,
+          88,
+          89
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "미국 소매판매 증가율 18개월 만에 최저, 연말 소비는 이어짐 (CNBC/NRF 집계)",
+        "why": "미국 소비 흐름을 보여주는 지표",
+        "headline_ids": [
+          3
+        ],
+        "related": [
+          "S&P500 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 엔비디아 — 늦게 낸 분기 보고서로 최악의 경우는 지웠지만 젠슨 황 문제는 남음",
+        "why": "국장 반도체와 연결되는 AI 대장 뉴스",
+        "headline_ids": [
+          10,
+          61
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 어도비 — 매출 전망 예상 하회·AI 경쟁 심화에 주가 급락",
+        "why": "AI 경쟁이 소프트웨어 실적에 부담",
+        "headline_ids": [
+          52
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] MS(마이크로소프트) — 클라우드에 EU 규제, 주가 반년 만에 최대 낙폭",
+        "why": "빅테크 핵심 사업에 규제 부담",
+        "headline_ids": [
+          69
+        ],
+        "related": [
+          "나스닥100 선물"
+        ]
+      }
+    ],
+    "term": "분기 보고서",
+    "term_explain": "석 달마다 내는 성적표",
+    "mood": "안도"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7223.75,
+      "prev_close": 7264.25,
+      "change_pct": -0.5575248649206777,
+      "date": "2026-12-10",
+      "price_text": "7,223.75",
+      "change_text": "-0.56%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 26644.75,
+      "prev_close": 26884.25,
+      "change_pct": -0.890856170434362,
+      "date": "2026-12-10",
+      "price_text": "26,644.75",
+      "change_text": "-0.89%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1321.28,
+      "prev_close": 1317.88,
+      "change_pct": 0.25799010532066013,
+      "date": "2026-12-10",
+      "price_text": "1,321.28원",
+      "change_text": "+0.26%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 90.16,
+      "prev_close": 89.7,
+      "change_pct": 0.512820512820511,
+      "date": "2026-12-10",
+      "price_text": "$90.16",
+      "change_text": "+0.51%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5351.09,
+      "prev_close": 5260.8798828125,
+      "change_pct": 1.7147344017912403,
+      "date": "2026-12-10",
+      "price_text": "5,351.09",
+      "change_text": "+1.71%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 733.78,
+      "prev_close": 724.6300048828125,
+      "change_pct": 1.2627127024180007,
+      "date": "2026-12-10",
+      "price_text": "733.78",
+      "change_text": "+1.26%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "[마감시황] “최악은 피했다”…한고비 넘긴 FOMC·엔비디아 분기 보고서에 코스피 상승",
+      "link": "https://www.hankyung.com/article/202612101926i",
+      "source": "한국경제 증권",
+      "published": "2026-12-10T07:12:09+00:00"
+    },
+    {
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "source": "CNBC",
+      "published": "2026-12-10T12:02:22+00:00"
+    },
+    {
+      "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
+      "link": "https://www.hankyung.com/article/2026121027131",
+      "source": "한국경제 증권",
+      "published": "2026-12-10T08:41:51+00:00"
+    },
+    {
+      "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261210149451008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-10T07:04:37+00:00"
+    },
+    {
+      "title": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261210049951008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-10T06:55:36+00:00"
+    },
+    {
+      "title": "[코스피] 90.21p(1.71%) 오른 5,351.09(장종료)",
+      "link": "https://www.yna.co.kr/view/AKR20261210148500008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-10T06:33:08+00:00"
+    },
+    {
+      "title": "[코스닥] 9.15p(1.26%) 오른 733.78(장종료)",
+      "link": "https://www.yna.co.kr/view/AKR20261210148300008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-10T06:32:53+00:00"
+    },
+    {
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "source": "CNBC",
+      "published": "2026-12-10T12:52:50+00:00"
+    },
+    {
+      "title": "어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락",
+      "link": "https://www.hankyung.com/article/202612102372i",
+      "source": "한국경제 증권",
+      "published": "2026-12-10T07:32:06+00:00"
+    },
+    {
+      "title": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
+      "link": "https://www.hankyung.com/article/202612102312i",
+      "source": "한국경제 증권",
+      "published": "2026-12-10T06:56:00+00:00"
+    }
+  ]
+}
