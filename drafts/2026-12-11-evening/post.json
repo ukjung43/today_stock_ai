@@ -1,0 +1,238 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-11T21:41:18.352143+09:00",
+  "post": "또 '검은 금요일'… 외국인 3조 던질 때 제 멘탈도 던졌읍니다 🖤 코스피 -5.36%\n🇰🇷 오늘 국장 마감: 코스피 5,064.32, 코스닥 -3.53%, AI 자금 조달 우려\n\n📌 오늘 밤 볼 것\n• 이란전 완화 기대에 브렌트유 -5.22%\n• AI 돈줄 불안: 엔스케일 자금난, 사모신용 차환 시험대\n• S&P500 선물 +0.11%, 나스닥100 선물 +0.26% (장중)\n\n👀 오늘 뉴스 탄 종목\n• 삼성전자 5.9%·SK하이닉스 8.1% 급락\n• 엔키화이트햇 — 코스닥 상장 첫날 240% 급등\n\n오늘 밤 한 줄 → 대만·일본도 동반 급락\n🐱 깨알 상식: 차환 — 만기가 된 빚을 새 빚으로 갚는 것\n💬 오늘 같은 날, 앱 열어보셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#검은금요일",
+  "reply": "🐱 한 번 더 풀어보면\n오늘 급락은 'AI에 들어갈 돈을 구할 수 있느냐'는 걱정이 컸어요. 엔스케일은 큰 AI 계약을 따냈지만 자금 마련에 쫓기고 있대요\n금리가 오르면서 사모신용 쪽 빚을 갈아타야 하는 부담도 거론돼요\n반대로 유가는 이란전 완화 기대에 크게 내렸어요\n국고채 금리는 위험회피 속에 내렸고 3년물은 연 3.555%예요\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "또 찾아온 검은 금요일",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피 5.36% 급락 검은 금요일, 외국인 3조 매도",
+        "why": "오늘 국장",
+        "headline_ids": [
+          75,
+          91,
+          37,
+          60
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "이란전 완화 기대에 유가 급락, 하원 결의안·셧다운",
+        "why": "오늘 밤 미장",
+        "headline_ids": [
+          7,
+          59
+        ],
+        "related": [
+          "브렌트유"
+        ]
+      },
+      {
+        "topic": "AI 인프라 자금난, 사모신용 차환 부담",
+        "why": "AI 투자 불안",
+        "headline_ids": [
+          2,
+          3,
+          34
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 삼성전자·SK하이닉스 급락",
+        "why": "반도체",
+        "headline_ids": [
+          63
+        ],
+        "related": [
+          "삼성전자",
+          "SK하이닉스"
+        ]
+      },
+      {
+        "topic": "[종목] 엔키화이트햇 상장 첫날 급등",
+        "why": "새내기주",
+        "headline_ids": [
+          87
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] AI·로봇주 CES 기대감 강세",
+        "why": "역행",
+        "headline_ids": [
+          68
+        ],
+        "related": []
+      }
+    ],
+    "term": "차환",
+    "term_explain": "만기가 된 빚을 새 빚으로 갚는 것",
+    "mood": "급락"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7060.75,
+      "prev_close": 7053.0,
+      "change_pct": 0.10988231958031225,
+      "date": "2026-12-11",
+      "price_text": "7,060.75",
+      "change_text": "+0.11%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 26083.25,
+      "prev_close": 26015.0,
+      "change_pct": 0.262348645012489,
+      "date": "2026-12-11",
+      "price_text": "26,083.25",
+      "change_text": "+0.26%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1324.86,
+      "prev_close": 1330.24,
+      "change_pct": -0.40443829684869703,
+      "date": "2026-12-11",
+      "price_text": "1,324.86원",
+      "change_text": "-0.40%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 83.57,
+      "prev_close": 88.17,
+      "change_pct": -5.217194056935471,
+      "date": "2026-12-11",
+      "price_text": "$83.57",
+      "change_text": "-5.22%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5064.32,
+      "prev_close": 5351.08984375,
+      "change_pct": -5.359092299392875,
+      "date": "2026-12-11",
+      "price_text": "5,064.32",
+      "change_text": "-5.36%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 707.88,
+      "prev_close": 733.780029296875,
+      "change_pct": -3.529672144619822,
+      "date": "2026-12-11",
+      "price_text": "707.88",
+      "change_text": "-3.53%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261211125051008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T06:59:03+00:00"
+    },
+    {
+      "title": "[속보] 또 '검은 금요일'…코스피, 5.36% 급락한 5064.32 마감",
+      "link": "https://www.hankyung.com/article/2026121147206",
+      "source": "한국경제 증권",
+      "published": "2026-12-11T06:34:40+00:00"
+    },
+    {
+      "title": "대만·일본도 흘러내렸다…외국인 3조 던지자 오천피도 위태",
+      "link": "https://www.hankyung.com/article/202612114702i",
+      "source": "한국경제 증권",
+      "published": "2026-12-11T07:21:22+00:00"
+    },
+    {
+      "title": "3조 넘게 던진 외국인…5천피 또 위태",
+      "link": "https://www.hankyung.com/article/2026121151051",
+      "source": "한국경제 증권",
+      "published": "2026-12-11T08:41:34+00:00"
+    },
+    {
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "source": "CNBC",
+      "published": "2026-12-11T10:43:59+00:00"
+    },
+    {
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "source": "CNBC",
+      "published": "2026-12-11T07:26:54+00:00"
+    },
+    {
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "source": "CNBC",
+      "published": "2026-12-11T12:05:24+00:00"
+    },
+    {
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-11T12:03:29+00:00"
+    },
+    {
+      "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261211046351008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T07:18:38+00:00"
+    },
+    {
+      "title": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 240% 급등 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261211042151008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-11T06:36:55+00:00"
+    },
+    {
+      "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261211080851008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T07:10:15+00:00"
+    },
+    {
+      "title": "아시아 증시 '검은 금요일'…韓·日·대만 동반 급락",
+      "link": "https://www.yna.co.kr/view/AKR20261211125800009",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T06:42:58+00:00"
+    },
+    {
+      "title": "대만 증시 또 5%대 급락…TSMC는 4.7% 빠져",
+      "link": "https://www.yna.co.kr/view/AKR20261211121200089",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-11T06:34:17+00:00"
+    },
+    {
+      "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
+      "link": "https://www.yna.co.kr/view/AKR20261211142400008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T07:40:15+00:00"
+    },
+    {
+      "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261211142451008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-11T07:48:14+00:00"
+    }
+  ]
+}
