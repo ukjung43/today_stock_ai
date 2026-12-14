@@ -1,0 +1,219 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-14T21:29:32.832024+09:00",
+  "post": "검은 금요일 지나고 코스닥이 기지개 켰읍니다 🙆 코스피 +1.32%\n🇰🇷 오늘 국장 마감: 코스피 5,131.24, 코스닥 +3.71%, 외국인은 7거래일째 매도\n\n📌 오늘 밤 볼 것\n• 메타·MS 연달아 서비스 장애\n• \"AI칩 담보대출 2천억달러 돌파\" 빚 부담 경고\n• S&P500 선물 +0.22%, 나스닥100 선물 +0.12% (장중)\n\n👀 오늘 뉴스 탄 종목\n• SK하이닉스 2.2% 상승, 삼성전자 0.2% 하락\n• 대신증권 — 자사주 소각에 애프터마켓 10%대 급등\n\n오늘 밤 한 줄 → 한은이 13년 만에 실물 금을 샀대오\n🐱 깨알 상식: 애프터마켓 — 정규장이 끝난 뒤 열리는 거래\n💬 오늘 인스타 잘 열리셨어오?\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스닥",
+  "reply": "🐱 한 번 더 풀어보면\n오늘 국장은 금요일 급락 뒤 저가매수가 들어오며 올랐어요. 다만 외국인은 7거래일째 팔았대요\n오늘 밤 미장에선 'AI 빚' 얘기를 볼 만해요. AI칩을 담보로 빌린 돈이 2천억달러를 넘었다는 보도가 나왔어요\n메타·MS 서비스 장애도 있었어요. 인도 최대 항공사는 MS 장애로 수백 편을 취소했대요\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "검은 금요일 뒤 기지개",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피 1.3% 반등, 코스닥 3.7% 급등, 외국인 7거래일째 매도",
+        "why": "오늘 국장",
+        "headline_ids": [
+          53,
+          87,
+          72,
+          57
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "메타·MS 서비스 장애",
+        "why": "오늘 밤 미장",
+        "headline_ids": [
+          80,
+          18
+        ],
+        "related": []
+      },
+      {
+        "topic": "AI칩 담보대출 2천억달러 돌파",
+        "why": "AI 빚 부담",
+        "headline_ids": [
+          98
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 삼성전자·SK하이닉스 엇갈림",
+        "why": "반도체",
+        "headline_ids": [
+          65
+        ],
+        "related": [
+          "삼성전자",
+          "SK하이닉스"
+        ]
+      },
+      {
+        "topic": "[종목] 보안주 강세",
+        "why": "AI 해킹 우려",
+        "headline_ids": [
+          68
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 대신증권 자사주 소각",
+        "why": "애프터마켓 급등",
+        "headline_ids": [
+          23,
+          29
+        ],
+        "related": []
+      },
+      {
+        "topic": "한은 13년만 실물 금 매입",
+        "why": "깨알 뉴스",
+        "headline_ids": [
+          14
+        ],
+        "related": []
+      }
+    ],
+    "term": "애프터마켓",
+    "term_explain": "정규장이 끝난 뒤 열리는 거래",
+    "mood": "반등"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7148.5,
+      "prev_close": 7132.5,
+      "change_pct": 0.22432527164388816,
+      "date": "2026-12-14",
+      "price_text": "7,148.50",
+      "change_text": "+0.22%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 26353.5,
+      "prev_close": 26322.5,
+      "change_pct": 0.11776996865799916,
+      "date": "2026-12-14",
+      "price_text": "26,353.50",
+      "change_text": "+0.12%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1325.78,
+      "prev_close": 1324.97,
+      "change_pct": 0.061133459625506426,
+      "date": "2026-12-14",
+      "price_text": "1,325.78원",
+      "change_text": "+0.06%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 85.53,
+      "prev_close": 84.77,
+      "change_pct": 0.8965435885336825,
+      "date": "2026-12-14",
+      "price_text": "$85.53",
+      "change_text": "+0.90%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5131.24,
+      "prev_close": 5064.31982421875,
+      "change_pct": 1.3214050080569972,
+      "date": "2026-12-14",
+      "price_text": "5,131.24",
+      "change_text": "+1.32%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 734.17,
+      "prev_close": 707.8800048828125,
+      "change_pct": 3.7139055964067857,
+      "date": "2026-12-14",
+      "price_text": "734.17",
+      "change_text": "+3.71%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261214135200008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-14T07:09:41+00:00"
+    },
+    {
+      "title": "코스피, 1.3% 반등하며 5,130선 마감…코스닥은 3.7%↑",
+      "link": "https://www.yna.co.kr/view/AKR20261214127900008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-14T06:35:01+00:00"
+    },
+    {
+      "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
+      "link": "https://www.hankyung.com/article/2026121488546",
+      "source": "한국경제 증권",
+      "published": "2026-12-14T06:48:57+00:00"
+    },
+    {
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "source": "CNBC",
+      "published": "2026-12-14T06:41:02+00:00"
+    },
+    {
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "source": "CNBC",
+      "published": "2026-12-14T08:57:27+00:00"
+    },
+    {
+      "title": "\"셰일혁명 뺨치는 빚잔치\"…AI칩 담보대출 2천억달러 돌파",
+      "link": "https://www.yna.co.kr/view/AKR20261214120400009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-14T06:07:00+00:00"
+    },
+    {
+      "title": "외국인·기관 교차매매…삼전 0.2%↓, 하이닉스 2.2%↑(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261214032351008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-14T06:57:08+00:00"
+    },
+    {
+      "title": "[특징주] AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261214063651008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-14T06:50:13+00:00"
+    },
+    {
+      "title": "대신증권, 550억원대 자사주 소각…애프터마켓서 주가 급등(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261214148651008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-14T08:24:02+00:00"
+    },
+    {
+      "title": "대신증권, 애프터마켓서 10%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261214148600008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-14T07:58:22+00:00"
+    },
+    {
+      "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년만에 실물 금 매입",
+      "link": "https://www.yna.co.kr/view/AKR20261214158900002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-14T09:10:08+00:00"
+    }
+  ]
+}
