@@ -1,0 +1,183 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-22T22:07:23.340290+09:00",
+  "post": "美 AI 반도체 수출통제법 불똥 걱정에 제 계좌부터 그을렸읍니다 🧯 코스피 -2.21%\n\n🇰🇷 오늘 국장 마감\n코스피 -2.21%, 코스닥 -1.97%. 반도체주 급락에 밀렸어오\n\n📌 오늘 밤 볼 것\n• 美 하원, AI 수출통제 강화 법안 통과 뒤 반도체주 하락\n• 美 10년물 금리 5% 위, 중요한 물가 지표 대기 중\n\n👀 미장 뉴스 탄 종목\n• 삼성전자·SK하이닉스 — 수출통제법 우려 속 3∼5%대 급락 마감\n• SAP — AI 따라잡으려 피그먼트 인수 딜\n\n오늘 밤 한 줄 → 반도체는 법안, 금리는 물가 지표\n\n🐱 깨알 상식: 10년물 금리 — 미국 정부가 10년간 돈 빌릴 때 내는 이자율\n\n💬 10년물 금리, 뉴스에서 들어보셨어오?\n\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#반도체",
+  "reply": "🐱 한 번 더 풀어보면\n수출통제는 나라가 특정 물건을 해외에 마음대로 못 팔게 막는 규칙이에오.\n이번엔 미국 하원이 AI 관련 수출통제를 더 조이는 법안을 통과시켰어오.\n그 뒤 미국 반도체주가 내렸고, 국장에서도 불똥이 튈까 걱정하는 뉴스가 나왔어오.\n외국인은 코스피에서 13거래일째 '팔자'였대오.\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "불똥 걱정에 계좌가 그을렸다",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "미국 하원이 AI 수출통제 강화 법안을 통과시킨 뒤 반도체주 하락",
+        "why": "반도체 수출 규제가 강해질 수 있다는 우려가 국내외 반도체주와 연결됨",
+        "headline_ids": [
+          6,
+          48,
+          67
+        ],
+        "related": [
+          "나스닥100 선물",
+          "코스피"
+        ]
+      },
+      {
+        "topic": "코스피 2%대 하락 마감, 반도체주 급락과 수출통제법 불똥 우려",
+        "why": "오늘 국장 마감의 가장 큰 이유. 외국인은 13거래일째 팔자",
+        "headline_ids": [
+          48,
+          52,
+          66
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "미국 10년물 금리 5% 위, 투자자들은 중요한 물가 지표를 기다리는 중",
+        "why": "금리는 주식시장 전체와 연결됨",
+        "headline_ids": [
+          5
+        ],
+        "related": [
+          "S&P500 선물",
+          "나스닥100 선물"
+        ]
+      },
+      {
+        "topic": "[종목] 삼성전자·SK하이닉스 — 3∼5%대 급락 마감",
+        "why": "헤드라인이 수출통제법을 악재로 의심(물음표)",
+        "headline_ids": [
+          67
+        ],
+        "related": [
+          "코스피"
+        ]
+      },
+      {
+        "topic": "[종목] SAP — AI를 따라잡기 위한 피그먼트 인수 딜",
+        "why": "기업용 소프트웨어 회사의 AI 인수 소식",
+        "headline_ids": [
+          24
+        ],
+        "related": []
+      }
+    ],
+    "term": "10년물 금리",
+    "term_explain": "미국 정부가 10년간 돈 빌릴 때 내는 이자율",
+    "mood": "긴장"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7381.5,
+      "prev_close": 7414.75,
+      "change_pct": -0.4484304932735439,
+      "date": "2026-12-22",
+      "price_text": "7,381.50",
+      "change_text": "-0.45%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 27780.0,
+      "prev_close": 28177.5,
+      "change_pct": -1.4107000266169845,
+      "date": "2026-12-22",
+      "price_text": "27,780.00",
+      "change_text": "-1.41%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1338.68,
+      "prev_close": 1332.29,
+      "change_pct": 0.4796253068025891,
+      "date": "2026-12-22",
+      "price_text": "1,338.68원",
+      "change_text": "+0.48%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 90.51,
+      "prev_close": 88.59,
+      "change_pct": 2.167287504232984,
+      "date": "2026-12-22",
+      "price_text": "$90.51",
+      "change_text": "+2.17%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5173.41,
+      "prev_close": 5290.33984375,
+      "change_pct": -2.210252029236659,
+      "date": "2026-12-22",
+      "price_text": "5,173.41",
+      "change_text": "-2.21%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 744.27,
+      "prev_close": 759.1900024414062,
+      "change_pct": -1.9652527553611687,
+      "date": "2026-12-22",
+      "price_text": "744.27",
+      "change_text": "-1.97%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "source": "CNBC",
+      "published": "2026-12-22T12:29:11+00:00"
+    },
+    {
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC",
+      "published": "2026-12-22T12:26:53+00:00"
+    },
+    {
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "source": "CNBC",
+      "published": "2026-12-22T08:03:00+00:00"
+    },
+    {
+      "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222137751008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-22T07:12:15+00:00"
+    },
+    {
+      "title": "[마감시황] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감",
+      "link": "https://www.hankyung.com/article/202612225738i",
+      "source": "한국경제 증권",
+      "published": "2026-12-22T07:08:05+00:00"
+    },
+    {
+      "title": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
+      "link": "https://www.hankyung.com/article/2026122257466",
+      "source": "한국경제 증권",
+      "published": "2026-12-22T06:53:58+00:00"
+    },
+    {
+      "title": "美반도체 수출통제법 악재? 삼전닉스 3∼5%대 급락 마감(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222044551008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-22T06:52:15+00:00"
+    }
+  ]
+}
