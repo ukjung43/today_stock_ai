@@ -1,0 +1,173 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-23T20:35:16.930902+09:00",
+  "post": "미래기금이 오늘 첫 출근했대오, 사원증 잉크도 안 말랐읍니다 🪪 코스피 +0.97%\n\n🇰🇷 오늘 국장 마감\n코스피 +0.97%, 코스닥은 하락. 미래기금이 투자를 시작했어오\n\n📌 오늘 밤 볼 것\n• 美 PCE 물가 발표 앞두고 국채 금리는 거의 제자리\n• 브렌트유 -3.25% (장중)\n\n👀 미장 뉴스 탄 종목\n• 엔비디아 — 올해 700억달러 투자, AI 회사들의 엔비디아 의존 더 커졌다는 보도\n• 삼성전자 — 美 반도체 급락에도 1%대 상승 마감\n\n오늘 밤 한 줄 → S&P500 선물 +0.13%, 나스닥100 선물 +0.02% (장중)\n\n🐱 깨알 상식: PCE — 미국 사람들이 쓴 돈으로 재는 물가 지표\n\n💬 PCE라는 말, 들어보셨어오?\n\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n밤사이 미국 반도체주가 급락했는데도 오늘 코스피는 올랐어요\n보도에서는 기관이 1조를 사들인 것과 미래기금이 투자를 시작한 것을 이유로 꼽았어요\n미국 하락이 국장에 미리 반영됐다는 풀이도 있었어요\n다만 코스닥은 내려서, 시장 전체가 오른 날은 아니었어요\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "미래기금 첫 출근 날",
+  "problems": [],
+  "attempts": 2,
+  "brief": {
+    "issues": [
+      {
+        "topic": "코스피 0.97% 상승 5,200선 회복, 미래기금 투자 개시",
+        "why": "오늘 국장",
+        "headline_ids": [
+          70,
+          98,
+          27,
+          77,
+          90
+        ],
+        "related": [
+          "코스피"
+        ]
+      },
+      {
+        "topic": "PCE 물가 발표 앞두고 미 국채 금리 보합",
+        "why": "오늘 밤 미장",
+        "headline_ids": [
+          13
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 엔비디아 — 올해 700억달러 투자",
+        "why": "AI 회사 의존도",
+        "headline_ids": [
+          30
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 삼성전자 — 1%대 상승 마감",
+        "why": "반도체",
+        "headline_ids": [
+          84
+        ],
+        "related": []
+      }
+    ],
+    "term": "PCE",
+    "term_explain": "미국 사람들이 쓴 돈으로 재는 물가 지표",
+    "mood": "반등"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7393.0,
+      "prev_close": 7383.5,
+      "change_pct": 0.12866526714971904,
+      "date": "2026-12-23",
+      "price_text": "7,393.00",
+      "change_text": "+0.13%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 27819.25,
+      "prev_close": 27814.5,
+      "change_pct": 0.017077423645939227,
+      "date": "2026-12-23",
+      "price_text": "27,819.25",
+      "change_text": "+0.02%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1339.0,
+      "prev_close": 1336.6,
+      "change_pct": 0.1795600778093709,
+      "date": "2026-12-23",
+      "price_text": "1,339.00원",
+      "change_text": "+0.18%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 88.37,
+      "prev_close": 91.34,
+      "change_pct": -3.2515874753667573,
+      "date": "2026-12-23",
+      "price_text": "$88.37",
+      "change_text": "-3.25%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5223.44,
+      "prev_close": 5173.41,
+      "change_pct": 0.9670604108315439,
+      "date": "2026-12-23",
+      "price_text": "5,223.44",
+      "change_text": "+0.97%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261223132551008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-23T07:16:10+00:00"
+    },
+    {
+      "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+      "link": "https://www.yna.co.kr/view/AKR20261223132500008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-23T06:35:34+00:00"
+    },
+    {
+      "title": "미래기금 주식 매수 개시…코스피 5200 회복",
+      "link": "https://www.hankyung.com/article/2026122387861",
+      "source": "한국경제 증권",
+      "published": "2026-12-23T08:51:17+00:00"
+    },
+    {
+      "title": "[마감시황] 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
+      "link": "https://www.hankyung.com/article/202612238391i",
+      "source": "한국경제 증권",
+      "published": "2026-12-23T06:59:05+00:00"
+    },
+    {
+      "title": "[코스닥] 3.74p(0.50%) 내린 740.53(장종료)",
+      "link": "https://www.yna.co.kr/view/AKR20261223131900008",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-23T06:32:53+00:00"
+    },
+    {
+      "title": "Treasury yields are little changed ahead of PCE inflation data",
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "source": "CNBC",
+      "published": "2026-12-23T10:06:04+00:00"
+    },
+    {
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "CNBC",
+      "published": "2026-12-23T08:46:15+00:00"
+    },
+    {
+      "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261223037651008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-23T06:48:58+00:00"
+    },
+    {
+      "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
+      "link": "https://www.hankyung.com/article/202612238113i",
+      "source": "한국경제 증권",
+      "published": "2026-12-23T08:06:21+00:00"
+    },
+    {
+      "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+      "link": "https://www.hankyung.com/article/2026122382436",
+      "source": "한국경제 증권",
+      "published": "2026-12-23T06:43:38+00:00"
+    }
+  ]
+}
