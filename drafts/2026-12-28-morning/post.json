@@ -1,0 +1,171 @@
+{
+  "slot": "morning",
+  "created_at": "2026-12-28T08:32:03.410085+09:00",
+  "post": "AI 빚이 늘자 '빚 보험료'도 사상 최고래오 ☂️ 성탄 전날 밤 S&P500은 +0.71%\n\n📌 오늘 이슈\n• 같은 날 나스닥 +0.63%, 필라델피아 반도체 -0.90%\n• 코스피, 배당 노린 수급과 대주주 지정 피하려는 수급이 섞였다는 보도\n\n👀 장 전 뉴스 탄 종목\n• SK하이닉스 — 하나증권 \"미중 갈등에 메모리 공급 제약 가능성\"\n• LG — 3분기 부진, 4분기 눈높이는 3배로\n\n증권가 한 줄 → BNP파리바 2027년 전망 \"글로벌 증시 낙관론에 경고등\"\n\n🐱 깨알 상식: CDS 프리미엄 — 빚 못 갚을 때를 대비한 보험료\n💬 빚에도 보험이 있는 거, 아셨어오?\n🤖 오늘의 국장 AI 기록: 오늘 관찰 후보 5개 기록해뒀어오, 결과는 밤에 공개\n더 자세한 얘기는 첫 댓글 🐾\n출근길 3분 국장 브리핑, 매일 아침 배달해오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#반도체",
+  "reply": "🐱 한 번 더 풀어보면\n보험료는 사고 날까 걱정될수록 비싸지잖아요\nCDS 프리미엄도 비슷해서, 회사 빚 걱정이 커지면 올라요\nAI 부채가 늘면서 빅테크의 이 비용이 사상 최고라는 보도가 나왔어요\n보험료가 비싸졌다는 거지, 부도가 났다는 뜻은 아니에요\n\n오늘 AI 관찰 후보 보기 👉 https://todaygukjang.kr/top5",
+  "card_comment": "AI 빚 보험료가 올랐다",
+  "problems": [],
+  "attempts": 1,
+  "brief": {
+    "issues": [
+      {
+        "topic": "AI 부채 늘며 빅테크 CDS 프리미엄 사상 최고",
+        "why": "AI 투자에 쓴 빚이 늘어 부도 걱정이 커졌다는 보도",
+        "headline_ids": [
+          3,
+          17
+        ],
+        "related": [
+          "나스닥",
+          "필라델피아 반도체"
+        ]
+      },
+      {
+        "topic": "코스피, 배당·대주주 지정 회피 수급 혼재",
+        "why": "연말 국장 수급 변수",
+        "headline_ids": [
+          5
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] SK하이닉스 — 하나증권 '미중 갈등에 메모리 공급 제약 가능성'",
+        "why": "메모리 대표 종목 증권사 분석",
+        "headline_ids": [
+          7
+        ],
+        "related": [
+          "필라델피아 반도체"
+        ]
+      },
+      {
+        "topic": "[종목] LG — 3분기 부진 뒤 4분기 눈높이 3배로",
+        "why": "실적 기대치 변화",
+        "headline_ids": [
+          21
+        ],
+        "related": []
+      }
+    ],
+    "term": "CDS 프리미엄",
+    "term_explain": "회사가 빚을 못 갚을 때를 대비한 보험료",
+    "mood": "관망"
+  },
+  "quotes": [
+    {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7430.93,
+      "prev_close": 7378.43994140625,
+      "change_pct": 0.7113977888359102,
+      "date": "2026-12-24",
+      "price_text": "7,430.93",
+      "change_text": "+0.71%"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 25187.15,
+      "prev_close": 25028.9609375,
+      "change_pct": 0.6320240895937079,
+      "date": "2026-12-24",
+      "price_text": "25,187.15",
+      "change_text": "+0.63%"
+    },
+    {
+      "symbol": "^DJI",
+      "name": "다우",
+      "kind": "index",
+      "price": 50539.15,
+      "prev_close": 50106.4609375,
+      "change_pct": 0.8635394605891467,
+      "date": "2026-12-24",
+      "price_text": "50,539.15",
+      "change_text": "+0.86%"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "필라델피아 반도체",
+      "kind": "index",
+      "price": 9743.253,
+      "prev_close": 9831.26953125,
+      "change_pct": -0.8952712665462714,
+      "date": "2026-12-24",
+      "price_text": "9,743.25",
+      "change_text": "-0.90%"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "usd",
+      "price": 141.83,
+      "prev_close": 140.80999755859375,
+      "change_pct": 0.7243821171020404,
+      "date": "2026-12-24",
+      "price_text": "$141.83",
+      "change_text": "+0.72%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1333.16,
+      "prev_close": 1332.98,
+      "change_pct": 0.013503578448292863,
+      "date": "2026-12-27",
+      "price_text": "1,333.16원",
+      "change_text": "+0.01%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 87.55,
+      "prev_close": 88.22,
+      "change_pct": -0.759464973928814,
+      "date": "2026-12-27",
+      "price_text": "$87.55",
+      "change_text": "-0.76%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261228020100009",
+      "source": "연합뉴스 마켓+",
+      "published": "2026-12-27T23:18:24+00:00"
+    },
+    {
+      "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
+      "link": "https://www.yna.co.kr/view/AKR20261228016700008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-27T23:06:29+00:00"
+    },
+    {
+      "title": "\"SK하이닉스, 미중 갈등에 메모리 공급 제약 가능성\"-하나",
+      "link": "https://www.hankyung.com/article/2026122846176",
+      "source": "한국경제 증권",
+      "published": "2026-12-27T22:48:18+00:00"
+    },
+    {
+      "title": "\"글로벌 증시 낙관론에 경고등\"…2027년 전망과 투자전략 [BNP파리바 분]",
+      "link": "https://www.hankyung.com/article/202612251912i",
+      "source": "한국경제 증권",
+      "published": "2026-12-27T22:00:04+00:00"
+    },
+    {
+      "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+      "link": "https://www.hankyung.com/article/202612284470i",
+      "source": "한국경제 증권",
+      "published": "2026-12-27T20:55:31+00:00"
+    },
+    {
+      "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+      "link": "https://www.hankyung.com/article/202612274217i",
+      "source": "한국경제 증권",
+      "published": "2026-12-27T08:53:30+00:00"
+    }
+  ]
+}
