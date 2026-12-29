@@ -1,0 +1,195 @@
+{
+  "slot": "evening",
+  "created_at": "2026-12-29T22:07:48.511954+09:00",
+  "post": "쿠바 공습 뉴스에 꼬리부터 말았는데, 국장은 올랐읍니다 🙀 코스피 +1.93%\n\n🇰🇷 오늘 국장 마감: 코스피 5,238.44, 코스닥 +3.27%. 개인 매수에 5,200선 회복\n\n📌 오늘 밤 볼 것\n• 연준 회의록 앞두고 美 국채금리 상승\n• 트럼프 \"미국이 호르무즈 완전 통제\" 주장, 이란은 美 대화 의지에 의문\n\n👀 미장 뉴스 탄 종목\n• 아메리칸항공 — 쿠바행 운항 일시 중단\n• 삼성바이오(국장) — 장 마감 뒤 유럽 제약사와 위탁생산 계약 소식\n\n오늘 밤 한 줄 → 나스닥100 선물 장중 -0.21%, 회의록 기다리는 중\n\n🐱 깨알 상식: 연준 회의록 — 미국 금리 회의에서 오간 말을 적은 기록\n\n💬 큰 뉴스 뜨면 계좌부터 여세오?\n\n더 자세한 얘기는 첫 댓글 🐾\n밤새 쌓인 미장 뉴스, 다음 장 전 아침에 정리해둘게오. 팔로우해두세오\n(투자 권유 아님, 저도 물려 있음)\n#코스피",
+  "reply": "🐱 한 번 더 풀어보면\n국채금리는 나라가 돈을 빌릴 때 내는 이자예요.\n미국 국채금리가 회의록을 앞두고 올랐다는 뉴스가 나왔어요.\n오늘은 우리나라 국고채 금리도 일제히 올랐고요.\n회의록은 새 결정이 아니라, 지난 회의에서 나눈 이야기를 보여주는 자료예요.\n\n오늘 후보, 장 마감 뒤 어떻게 됐는지 👉 https://todaygukjang.kr/",
+  "card_comment": "꼬리 말았다가 다시 폈다",
+  "problems": [],
+  "attempts": 2,
+  "brief": {
+    "issues": [
+      {
+        "topic": "쿠바 공습 뉴스에도 코스피·코스닥 상승 마감, 개인 매수에 5200 회복",
+        "why": "전쟁 뉴스가 있던 날에도 국장이 반등",
+        "headline_ids": [
+          57,
+          66,
+          71,
+          85
+        ],
+        "related": [
+          "코스피",
+          "코스닥"
+        ]
+      },
+      {
+        "topic": "연준 회의록을 앞두고 미국 국채금리 상승",
+        "why": "금리는 주식시장 전체와 연결. 국내 국고채 금리도 일제히 상승",
+        "headline_ids": [
+          1,
+          45,
+          50
+        ],
+        "related": [
+          "나스닥100 선물",
+          "S&P500 선물"
+        ]
+      },
+      {
+        "topic": "트럼프 호르무즈 '완전한 통제' 발언, 이란은 미국의 대화 의지에 의문",
+        "why": "호르무즈는 유가와 연결되는 이슈",
+        "headline_ids": [
+          3
+        ],
+        "related": [
+          "브렌트유"
+        ]
+      },
+      {
+        "topic": "[종목] 아메리칸항공 — 미 항공당국 금지 뒤 쿠바행 운항을 최소 1월 2일까지 중단",
+        "why": "쿠바 공습의 영향을 받은 회사 소식",
+        "headline_ids": [
+          7
+        ],
+        "related": []
+      },
+      {
+        "topic": "[종목] 삼성바이오 — 유럽 제약사와 2천738억원 규모 위탁생산 계약",
+        "why": "국장 마감 뒤 나온 수주 소식",
+        "headline_ids": [
+          16
+        ],
+        "related": [
+          "코스피"
+        ]
+      }
+    ],
+    "term": "연준 회의록",
+    "term_explain": "미국 금리 정하는 회의에서 오간 말을 적은 기록",
+    "mood": "안도"
+  },
+  "quotes": [
+    {
+      "symbol": "ES=F",
+      "name": "S&P500 선물",
+      "kind": "index",
+      "price": 7475.75,
+      "prev_close": 7480.25,
+      "change_pct": -0.06015841716520143,
+      "date": "2026-12-29",
+      "price_text": "7,475.75",
+      "change_text": "-0.06%"
+    },
+    {
+      "symbol": "NQ=F",
+      "name": "나스닥100 선물",
+      "kind": "index",
+      "price": 28124.25,
+      "prev_close": 28184.75,
+      "change_pct": -0.21465508830129654,
+      "date": "2026-12-29",
+      "price_text": "28,124.25",
+      "change_text": "-0.21%"
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "원/달러 환율",
+      "kind": "fx",
+      "price": 1330.84,
+      "prev_close": 1338.23,
+      "change_pct": -0.5522219648341542,
+      "date": "2026-12-29",
+      "price_text": "1,330.84원",
+      "change_text": "-0.55%"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "브렌트유",
+      "kind": "usd",
+      "price": 88.07,
+      "prev_close": 87.99,
+      "change_pct": 0.09091942266166164,
+      "date": "2026-12-29",
+      "price_text": "$88.07",
+      "change_text": "+0.09%"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "kind": "index",
+      "price": 5238.44,
+      "prev_close": 5139.08984375,
+      "change_pct": 1.933224739606887,
+      "date": "2026-12-29",
+      "price_text": "5,238.44",
+      "change_text": "+1.93%"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "kind": "index",
+      "price": 761.8,
+      "prev_close": 737.7000122070312,
+      "change_pct": 3.266908959492487,
+      "date": "2026-12-29",
+      "price_text": "761.80",
+      "change_text": "+3.27%"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Treasury yields rise as investors look ahead to Fed minutes",
+      "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "source": "CNBC",
+      "published": "2026-12-29T13:06:13+00:00"
+    },
+    {
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "source": "CNBC",
+      "published": "2026-12-29T13:00:11+00:00"
+    },
+    {
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "source": "CNBC",
+      "published": "2026-12-29T11:19:30+00:00"
+    },
+    {
+      "title": "삼성바이오, 유럽 제약사와 2천738억원 규모 위탁생산 계약",
+      "link": "https://www.yna.co.kr/view/AKR20261229166200017",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-29T09:15:20+00:00"
+    },
+    {
+      "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229149651008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-29T07:49:46+00:00"
+    },
+    {
+      "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229134051008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-29T07:34:20+00:00"
+    },
+    {
+      "title": "전쟁에도 오른 코스피…\"쿠바공습, 이란 전쟁과는 달라\"",
+      "link": "https://www.hankyung.com/article/202612298601i",
+      "source": "한국경제 증권",
+      "published": "2026-12-29T07:05:20+00:00"
+    },
+    {
+      "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
+      "link": "https://www.hankyung.com/article/2026122988096",
+      "source": "한국경제 증권",
+      "published": "2026-12-29T06:57:40+00:00"
+    },
+    {
+      "title": "코스피, 1.93% 반등해 5,200선 회복…코스닥 3%대 급등",
+      "link": "https://www.yna.co.kr/view/AKR20261229134000008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-29T06:39:11+00:00"
+    }
+  ]
+}
